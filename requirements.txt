@@ -1,0 +1,6 @@
+langchain-core
+langgraph
+dotenv
+langchain-groq
+pydantic
+streamlit
